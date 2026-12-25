@@ -1,0 +1,162 @@
+/* Responsive css */
+@media (max-width: 1199.98px) {
+.wrapper {
+    padding:12px 6px;
+    margin: 25px auto;
+    min-height: auto;
+}
+.foot_section {
+    position: inherit;
+}
+.assessment-section {
+    margin: 6px 0;
+    border: none;
+    padding:6px 0px;
+}
+.pre img {
+    bottom:40px;
+    left: 18px;
+}
+.next img {
+    bottom: 40px;
+    right: 18px;
+  }
+}
+@media (max-width: 991.98px) {
+.wrapper {
+    min-height: auto;
+    padding:6px 2px;
+    margin:12px auto;
+}
+.heading {
+    font-size: 24px;
+    margin: 0 0 0px 0;
+    padding:3px 0;
+}
+.assessment-section {
+    margin: 6px 0;
+    border: none;
+    padding:6px 0px;
+}
+.foot_section {
+    position: inherit;
+}
+.pre img {
+    width: 3%;
+    left: 15px;
+    bottom: 32px;
+}
+.next img {
+    width: 3%;
+    right: 15px;
+    bottom: 32px;
+  }
+}
+@media (max-width:767.98px) {
+.wrapper {
+    min-height: auto;
+    padding:6px 2px;
+    margin: 3px auto;
+}
+.heading {
+    font-size: 24px;
+    margin: 0 0 0px 0;
+    padding:3px 0;
+}
+.assessment-section {
+    margin: 6px 0;
+    border: none;
+    padding:6px 0px;
+}
+.assessment-section:hover {
+    border:none;
+}
+.que-list {
+   text-align: center;
+}
+.foot_section {
+    position: inherit;
+  }
+.pre img {
+    width:5%;
+    left: 15px;
+    bottom: 27px;
+}
+.next img {
+    width:5%;
+    right: 15px;
+    bottom: 27px;
+}
+}
+@media (max-width: 575.98px) {
+.heading {
+    font-size: 21px;
+    margin: 0 0 0px 0;
+    padding: 2px 0;
+}
+.wrapper {
+   min-height: auto;
+   padding: 1px 2px;
+   margin: 3px auto;
+}
+.assessment-section {
+    margin: 0px 0;
+    border: none;
+    padding: 0px 0px;
+}
+.option-section {
+    margin:6px 3px;
+}
+.question-hedi {
+    font-size: 19px;
+    margin: 6px 2px 2px 2px;
+}
+.sab-que {
+    font-size:18px;
+    margin: 3px 2px;
+}
+.que-list {
+    font-size:18px;
+    margin: 4px 1px;
+}
+.sab-opt {
+    font-size: 18px;
+    margin: 0px 0px;
+}
+.engFont {
+    font-size: 15px;
+    margin: 2px 0px;
+}
+.number {
+    width: 25px;
+    height: 25px;
+}
+.tickimg img {
+    width: 85%;
+}
+.foot_section {
+    position: relative;
+}
+.footer-buttom {
+    font-size: 12px;
+    padding: 4px;
+    margin: 0 0px;
+    width: 76px;
+}
+.pre img {
+    width:5%;
+    left: 15px;
+    bottom:14px;
+}
+.next img {
+    width:5%;
+    right: 15px;
+    bottom:14px;
+}
+.rightTick img {
+    max-width: 28px;
+}
+}
+/* Responsive css */
+
+

@@ -1,0 +1,179 @@
+/* Responsive css */
+@media (max-width: 1199.98px) {
+.wrapper {
+    padding: 0px 6px;
+    margin: 20px auto;
+    min-height: auto;
+}
+.foot_section {
+    position: inherit;
+}
+.pre img {
+    bottom:40px;
+    left: 18px;
+}
+.next img {
+    bottom: 40px;
+    right: 18px;
+  }
+}
+@media (max-width: 991.98px) {
+.wrapper {
+    min-height: auto;
+    padding:6px 2px;
+    margin:12px auto;
+}
+.heading {
+    font-size: 24px;
+    margin: 0 0 0px 0;
+    padding:3px 0;
+}
+.assessment-section {
+    margin: 6px 0;
+    border: none;
+    padding:6px 0px;
+}
+.assessment-section:hover {
+    border:none;
+}
+.foot_section {
+    position: inherit;
+}
+.pre img {
+    width: 3%;
+    left: 15px;
+    bottom: 32px;
+}
+.next img {
+    width: 3%;
+    right: 15px;
+    bottom: 32px;
+  }
+}
+@media (max-width:767.98px) {
+.wrapper {
+    min-height: auto;
+    padding:6px 2px;
+    margin: 3px auto;
+}
+.heading {
+    font-size: 24px;
+    margin: 0 0 0px 0;
+    padding:3px 0;
+}
+.assessment-section {
+    margin: 6px 0;
+    border: none;
+    padding:6px 0px;
+}
+.assessment-section:hover {
+    border:none;
+}
+.que-list {
+   text-align: center;
+   font-size: 18px;
+}
+.que_space {
+    margin: 10px 0;
+  }
+.sab-que {
+    font-size: 19px;
+    margin: 0px 2px;
+  }
+  .drop {
+    width: 26%;
+    font-size:20px;
+  }
+.foot_section {
+    position: inherit;
+  }
+  .rightTick img {
+    max-width: 22px;
+}
+.pre img {
+    width:5%;
+    left: 15px;
+    bottom: 27px;
+}
+.next img {
+    width:5%;
+    right: 15px;
+    bottom: 27px;
+}
+}
+@media (max-width: 575.98px) {
+.heading {
+    font-size: 21px;
+    margin: 0 0 0px 0;
+    padding: 2px 0;
+}
+.wrapper {
+   min-height: auto;
+   padding: 3px 2px;
+   margin: 2px auto;
+}
+.fixed-div {
+    display: inline-block;
+    justify-self: start;
+}
+.que_space {
+    margin:8px 0;
+  }
+.drag {
+    font-size: 20px;
+    margin: 0px 5px;
+  }
+.drop {
+    height: 28px;
+    font-size: 20px;
+    padding: 0px 0 0 0;
+    width:35%;
+    text-align: left;
+}
+.drag_area{
+    margin:6px auto;
+}
+.assessment-section {
+    margin: 0px 0;
+    border: none;
+    padding: 0px 0px;
+}
+.question-hedi {
+    font-size:20px;
+    margin:2px 2px 2px 2px;
+}
+.que-list {
+    font-size: 18px;
+    margin:5px 0px;
+}
+.sab-que {
+    font-size: 18px;
+    margin: 0px 0px;
+}
+.rightTick img {
+    max-width: 20px;
+    margin: 6px 0 10px -32px;
+}
+.foot_section {
+    position: relative;
+}
+.footer-buttom {
+    font-size: 12px;
+    padding: 4px;
+    margin: 0 0px;
+    width: 76px;
+}
+.pre img {
+    width:5%;
+    left: 15px;
+    bottom:14px;
+}
+.next img {
+    width:5%;
+    right: 15px;
+    bottom:14px;
+}
+}
+/* Responsive css */
+
+
